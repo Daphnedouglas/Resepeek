@@ -1,0 +1,51 @@
+﻿tiktokVideoId,recipe_name,n_gold,n_pred,missing_from_extraction,missing_from_my_gold,token_strict_P,token_strict_R,token_strict_F1,entity_partial_P,entity_partial_R,entity_partial_F1,entity_exact_P,entity_exact_R,entity_exact_F1
+6982829176160046362,Dalgona Milo Dinosaur,6,6,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7083126962297769242,Makaroni Goreng Bujang,14,14,air; cili boh; cili padi,chili padi; cili bon; telur,0.875,0.875,0.875,0.7857,0.7857,0.7857,0.7857,0.7857,0.7857
+7087426417956326683,Pasta Cili Padi,10,6,bawang putih; garam; kicap manis; sotong; udang,jalen,0.9,0.5625,0.6923,0.8333,0.5,0.625,0.8333,0.5,0.625
+7092297864579239195,Chocolate Chip Muffins,12,12,chocolate chip; esen vanila,coklat chip; eser vanila,0.9048,0.9048,0.9048,0.8333,0.8333,0.8333,0.8333,0.8333,0.8333
+7092671985238478106,Kek Batik Ganache,11,11,biskut marie; chocolate; serbuk milo,biskut meri; coklat; milo,0.8889,0.8421,0.8649,0.8182,0.8182,0.8182,0.7273,0.7273,0.7273
+7177231386858851611,Gulai Ayam & Sagu Gula Melaka,23,23,buah plaga; krim kelapa; perasa; santan kelapa; serbuk,buah pelaga; kecap; krim kelapa saji; santan; serbuk perasa,0.9231,0.9474,0.9351,0.913,0.913,0.913,0.7826,0.7826,0.7826
+7214716446797024539,Agar-Agar Buah Sejuk,8,8,kiwi; laici; manga; tembikai,buah kiwi; buah laici dalam; buah mangga; tebikan merah,0.5625,0.8182,0.6667,0.75,0.75,0.75,0.5,0.5,0.5
+7217305435802504453,Golden Ball Isi Ketam,7,10,blackpepper; breadcrumb; mayonis,breadcrumbs; lada hitam; mayonnaise; minyak untuk menggoreng; rumpai laut; seasoning,0.375,0.6667,0.48,0.4,0.5714,0.4706,0.4,0.5714,0.4706
+7220662399517560091,Chicken Alfredo Pasta,12,13,krim masak,air rebusan pasta; krim,0.85,0.9444,0.8947,0.9231,1.0,0.96,0.8462,0.9167,0.88
+7221406389170752794,Cornflakes Madu Biscoff,6,5,biscoff cookie; biscoff spread,jalen,0.8333,0.5556,0.6667,0.8,0.6667,0.7273,0.8,0.6667,0.7273
+7249593426067442945,Sup Tulang Pedas,12,13,air; limau; rempah sup bunjut; serbuk perasa,bawang goreng; gula; limau nipis; perasa; sebut,0.7727,0.7727,0.7727,0.7692,0.8333,0.8,0.6154,0.6667,0.64
+7272596511303765250,Cheezy Korean Chicken,9,9,brown sugar; cheese mozarella; tyson chicken karage,gula perang; keju mozzarella; tyson chicken karaage,0.6667,0.6667,0.6667,0.6667,0.6667,0.6667,0.6667,0.6667,0.6667
+7301928107911515393,Fish & Chips dengan Creamy Cajun Pasta,23,24,baby tomato; blackpepper; cajun spices; daun parsley; fries; ikan helibert; parmesan cheese; sour cream; sparkling water,air mineral sparkling; daun parsli; ikan halibut; kejun spices; krim; lada hitam; lemak; minyak; parmesan; tomat bayi,0.6923,0.7105,0.7013,0.625,0.6522,0.6383,0.5833,0.6087,0.5957
+7307484628019956999,Loaded Potato Bowl Bujang,10,10,air; jagung; mayonis; tepung goreng ayam,air sky juice; garam; mayonnaise; tepung goreng ayam serbaguna,0.7368,0.875,0.8,0.8,0.8,0.8,0.6,0.6,0.6
+7308664679742622983,Chai Masala,9,8,air; teh,teh kering,0.9375,0.9375,0.9375,1.0,0.8889,0.9412,0.875,0.7778,0.8235
+7334135165070904584,Bubble Chocolate Drink,5,7,serbuk agar; serbuk koko; susu,agar agar; minyak frother; serbuk popor; susu full cream; vico,0.4167,0.7143,0.5263,0.5714,0.8,0.6667,0.2857,0.4,0.3333
+7339360291299413256,Airfryer Chicken Teriyaki,10,10,ayam; bawang putih; halia,ayam bahagian peha; hirisan bawang putih; hirisan halia,0.8182,1.0,0.9,1.0,1.0,1.0,0.7,0.7,0.7
+7345069344189107458,Telur Dadar Pad Kra Pao,8,8,daun thai bezzel,daun thai basil daun selasih thai,0.7895,0.9375,0.8571,0.875,0.875,0.875,0.875,0.875,0.875
+7353514641684794640,Kerepek Popia Pedas Manis,7,7,kulit popia,kulit popiah,0.9091,0.9091,0.9091,0.8571,0.8571,0.8571,0.8571,0.8571,0.8571
+7357252739862203655,Nasi Goreng Udang,7,9,veggie,minyak masak; mixed veggie; nasi,0.75,1.0,0.8571,0.7778,1.0,0.875,0.6667,0.8571,0.75
+7362853498314099975,Peanut Butter French Toast Bites,4,7,roti; susu,honey; margarin butter; roti putih; susu full cream susu sejat; susu pekat,0.3333,1.0,0.5,0.5714,1.0,0.7273,0.2857,0.5,0.3636
+7375330393236589832,Cekodok Pisang Express,2,2,tepung cekodok,tepung cekodok pisang,0.75,1.0,0.8571,1.0,1.0,1.0,0.5,0.5,0.5
+7389071186421910801,Egg Tuna Toast,8,6,keju; mayonis; serbuk; tuna,serbuk italian herbs; tuna mayonis,0.8462,0.9167,0.88,1.0,0.75,0.8571,0.6667,0.5,0.5714
+7399936304311438599,Smores Dip,2,2,coklat,milk chocolate,0.3333,0.5,0.4,0.5,0.5,0.5,0.5,0.5,0.5
+7443793650301029640,Cilok Tepung Gandum,7,7,daun bawang; garam; perasa; tepung ubi kayu,daun bawang daun sup; garam perasa; lada sulah; tepung ubi,0.7333,0.9167,0.8148,0.8571,0.8571,0.8571,0.4286,0.4286,0.4286
+7446804448116215048,Tiramisu Mudah Halal,8,8,biskut ladyfinger; kopi; whipping cream,anchor whipping cream; kopi sejuk; ladyfinger savoiardi,0.8235,0.9333,0.875,0.875,0.875,0.875,0.625,0.625,0.625
+7467491290096127250,Pasta Cili Kering,10,9,bawang merah; garam,bawang besar,0.9412,0.8889,0.9143,0.8889,0.8,0.8421,0.8889,0.8,0.8421
+7478170848759696648,Sup Ayam & Sup Ikan Siam,15,16,perencah sup; rempah sup ikan,ikan; spaghetti; sup ikan,0.9231,0.8889,0.9057,0.875,0.9333,0.9032,0.8125,0.8667,0.8387
+7479656713285569800,Kuey Teow Goreng Kerang,13,15,kicap karamel; kueh tiaw; tauge,cili jeruk; cili potong; kicap caramel; kuitiau; toge,0.7083,0.8095,0.7556,0.6667,0.7692,0.7143,0.6667,0.7692,0.7143
+7480771496906902802,Kek Pisang Chocolate Chip,14,14,bikarbonat soda; chocolate chips; krimer manis; krimer sejat,bicarbonate soda; coklat chip coklat coins; fnn creamer; fnn krim manis,0.64,0.7273,0.6809,0.7143,0.7143,0.7143,0.7143,0.7143,0.7143
+7480771961572838664,Suhun Goreng,17,17,air teh bunga; cili besar merah; sos ikan thai,cili merah; sos ikan; teh bunga,1.0,0.9062,0.9508,1.0,1.0,1.0,0.8235,0.8235,0.8235
+7481911296225545479,Cheesy Garlic Bread,11,11,daun parsley; minyak sapi tulen,minyak sapi; parsley,1.0,0.8889,0.9412,1.0,1.0,1.0,0.8182,0.8182,0.8182
+7483768833728154888,Coklat Beignet,12,9,esen vanila; hazelnut; kaya; sugar powder; susu sejat,esens vanila; susu sejati,0.8462,0.6471,0.7333,0.7778,0.5833,0.6667,0.7778,0.5833,0.6667
+7484835824719187208,Apple Asam Boi Limau & Tauhu Bergedil,17,18,bawang besar merah; daging kisar; lada sulah; vida zero green apple,bawang merah; blackpepper; daging kisar goreng; tauhu kering; vida zero green apple flavour,0.8611,0.9118,0.8857,0.8889,0.9412,0.9143,0.7222,0.7647,0.7429
+7496706511016627464,Telur Mata Masak Sos,9,9,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7512307584523750674,Spicy Crispy Beef & Nasi Butter,19,21,beras; daging; telur,beras wangi saji aroma; daging lembut; mentega; minyak masak saji; telur ayam,0.7805,1.0,0.8767,0.9048,1.0,0.95,0.7619,0.8421,0.8
+7519755185221061896,Cottage Pie Mudah,12,13,dry parsley; garam minced meat; kentang; pepper; susu,daging kisar; garam; lada hitam; parsnip kering; russet potato; susu full cream,0.5833,0.7,0.6364,0.6923,0.75,0.72,0.5385,0.5833,0.56
+7525314228987694354,Ayam Kung Pao,17,16,cili kering; kacang gajus; lada szechuan; sweet vinegar,cuka manis; kacang gajus goreng; lada,0.8966,0.8387,0.8667,0.9375,0.8824,0.9091,0.8125,0.7647,0.7879
+7543097539982069000,Dimsum Goreng Cheese,13,11,isi ayam; kulit popia; lada hitam; minyak; telur,ayam kisar; serbuk blackpepper; telur ayam,0.8095,0.7391,0.7727,0.8182,0.6923,0.75,0.7273,0.6154,0.6667
+7561291235336490258,Spicy Garlic Butter Chicken,13,13,ayam; bawng putih; chilli flakes,ayam bahagian peha; bancuhan air tepung jagung; chili flakes,0.72,0.8571,0.7826,0.8462,0.8462,0.8462,0.7692,0.7692,0.7692
+7594661919693278472,Kangkung Goreng Pedas Tempe,8,8,tempe,tempe goreng,0.9286,1.0,0.963,1.0,1.0,1.0,0.875,0.875,0.875
+7602499270058528007,Potato Pancake Keju,5,5,cheese mozarella,cheese mozzarella,0.875,0.875,0.875,0.8,0.8,0.8,0.8,0.8,0.8
+7612149333114408199,Apple Fritters,12,12,cinamon; epal hijau; icing sugar,apple hijau; cinnamon; gula ising,0.7778,0.7778,0.7778,0.75,0.75,0.75,0.75,0.75,0.75
+7612937971909610772,Nasi Baked Tuna,7,7,nasi; seaweed; tuna,nasi biasa; rumpai laut; tuna dalam,0.7143,0.9091,0.8,0.8571,0.8571,0.8571,0.5714,0.5714,0.5714
+7615890003549326599,Almond Crunch Raya,6,6,esen vanilla; mentega; tepung naik sendiri,majerin cair; penutup esen vanilla; tepung kek,0.6923,0.75,0.72,0.6667,0.6667,0.6667,0.5,0.5,0.5
+7654858522575850759,Egg Tart Express,3,3,roti paratha; telur,instant paratha puff pastry; telur ayam,0.5556,0.8333,0.6667,0.6667,0.6667,0.6667,0.3333,0.3333,0.3333
+7665925121965657362,Mi Sedaap Kolo,9,13,mi sedaap mi goreng perisa asli; pewarna merah,air; ayam paha tanpa tulang; daun bawang; garam; mi sedaap mi goreng perisa asli ayam charsiew; serbuk perencah ayam,0.6176,0.913,0.7368,0.6154,0.8889,0.7273,0.5385,0.7778,0.6364
+7684085155908046098,Kuih Susu Bakar,5,5,esen vanilla,essen vanilla,0.9,0.9,0.9,0.8,0.8,0.8,0.8,0.8,0.8
+7690419676882439442,Bang Bang Chicken Popcorn,9,11,serbuk black pepper,chili oil; daun bawang; serbuk lada hitam,0.75,0.9,0.8182,0.7273,0.8889,0.8,0.7273,0.8889,0.8
+7690817150814080262,Ayam Crispy Masam Manis,11,11,kicap cair,kecap cair,0.9524,0.9524,0.9524,0.9091,0.9091,0.9091,0.9091,0.9091,0.9091

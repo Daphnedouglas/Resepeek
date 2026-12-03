@@ -1,0 +1,51 @@
+﻿tiktokVideoId,recipe_name,n_gold,n_pred,missing_from_extraction,missing_from_my_gold,token_strict_P,token_strict_R,token_strict_F1,entity_partial_P,entity_partial_R,entity_partial_F1,entity_exact_P,entity_exact_R,entity_exact_F1
+6982829176160046362,Dalgona Milo Dinosaur,6,6,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7083126962297769242,Makaroni Goreng Bujang,14,14,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7087426417956326683,Pasta Cili Padi,10,6,garlic; kicap manis; salt; sotong; udang,jalen,0.8889,0.5714,0.6957,0.8333,0.5,0.625,0.8333,0.5,0.625
+7092297864579239195,Chocolate Chip Muffins,12,12,chocolate chip,coklat chip,0.9524,0.9524,0.9524,0.9167,0.9167,0.9167,0.9167,0.9167,0.9167
+7092671985238478106,Kek Batik Ganache,11,11,chocolate,coklat,0.9444,0.9444,0.9444,0.9091,0.9091,0.9091,0.9091,0.9091,0.9091
+7177231386858851611,Gulai Ayam & Sagu Gula Melaka,23,23,santan kelapa; serbuk,kecap; santan,0.9714,0.9444,0.9577,0.9565,0.9565,0.9565,0.913,0.913,0.913
+7214716446797024539,Agar-Agar Buah Sejuk,8,8,manga,mangga,0.9091,0.9091,0.9091,0.875,0.875,0.875,0.875,0.875,0.875
+7217305435802504453,Golden Ball Isi Ketam,10,10,lada sulah,pepper,0.9333,0.875,0.9032,0.9,0.9,0.9,0.9,0.9,0.9
+7220662399517560091,Chicken Alfredo Pasta,13,13,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7221406389170752794,Cornflakes Madu Biscoff,6,5,biscoff cookie; biscoff spread,jalen,0.8333,0.5556,0.6667,0.8,0.6667,0.7273,0.8,0.6667,0.7273
+7249593426067442945,Sup Tulang Pedas,12,13,air; rempah sup bunjut,bawang; gula; sebut,0.8333,0.7895,0.8108,0.7692,0.8333,0.8,0.7692,0.8333,0.8
+7272596511303765250,Cheezy Korean Chicken,11,9,brown sugar; cheese mozarella,,1.0,0.7895,0.8824,1.0,0.8182,0.9,1.0,0.8182,0.9
+7301928107911515393,Fish & Chips dengan Creamy Cajun Pasta,27,23,baby tomato; fries; lada sulah; sour cream; sparkling water,lemak,0.9688,0.775,0.8611,0.9565,0.8148,0.88,0.9565,0.8148,0.88
+7307484628019956999,Loaded Potato Bowl Bujang,11,10,jagung,,1.0,0.9375,0.9677,1.0,0.9091,0.9524,1.0,0.9091,0.9524
+7308664679742622983,Chai Masala,9,8,air,,1.0,0.9412,0.9697,1.0,0.8889,0.9412,1.0,0.8889,0.9412
+7334135165070904584,Bubble Chocolate Drink,6,7,serbuk koko,milk; serbuk popor,0.8182,0.9,0.8571,0.7143,0.8333,0.7692,0.7143,0.8333,0.7692
+7339360291299413256,Airfryer Chicken Teriyaki,10,10,garlic; halia,hirisan bawang putih; hirisan halia,0.8095,0.9444,0.8718,0.9,0.9,0.9,0.8,0.8,0.8
+7345069344189107458,Telur Dadar Pad Kra Pao,8,8,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7353514641684794640,Kerepek Popia Pedas Manis,7,7,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7357252739862203655,Nasi Goreng Udang,7,9,,cooking oil; nasi,0.7857,1.0,0.88,0.7778,1.0,0.875,0.7778,1.0,0.875
+7362853498314099975,Peanut Butter French Toast Bites,7,7,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7375330393236589832,Cekodok Pisang Express,2,1,tepung cekodok,,1.0,0.3333,0.5,1.0,0.5,0.6667,1.0,0.5,0.6667
+7389071186421910801,Egg Tuna Toast,9,6,keju; mayonis; serbuk; tuna,tuna mayonis,1.0,0.8667,0.9286,1.0,0.6667,0.8,0.8333,0.5556,0.6667
+7399936304311438599,Smores Dip,2,2,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7443793650301029640,Cilok Tepung Gandum,8,7,daun bawang; perasa; salt,daun bawang daun sup; garam perasa,0.7857,0.9167,0.8462,1.0,0.875,0.9333,0.7143,0.625,0.6667
+7446804448116215048,Tiramisu Mudah Halal,8,8,biskut ladyfinger; kopi,kopi sejuk; ladyfinger savoiardi,0.875,0.9333,0.9032,0.875,0.875,0.875,0.75,0.75,0.75
+7467491290096127250,Pasta Cili Kering,10,9,salt; shallot,onion,0.9333,0.875,0.9032,0.8889,0.8,0.8421,0.8889,0.8,0.8421
+7478170848759696648,Sup Ayam & Sup Ikan Siam,15,16,perencah sup; rempah sup ikan,ikan; spaghetti; sup ikan,0.913,0.875,0.8936,0.875,0.9333,0.9032,0.8125,0.8667,0.8387
+7479656713285569800,Kuey Teow Goreng Kerang,15,15,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7480771496906902802,Kek Pisang Chocolate Chip,14,14,krimer manis,fnn krim manis,0.913,0.9545,0.9333,0.9286,0.9286,0.9286,0.9286,0.9286,0.9286
+7480771961572838664,Suhun Goreng,17,17,sos ikan thai,sos ikan,1.0,0.963,0.9811,1.0,1.0,1.0,0.9412,0.9412,0.9412
+7481911296225545479,Cheesy Garlic Bread,11,11,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7483768833728154888,Coklat Beignet,12,9,hazelnut; kaya; sugar powder; susu sejat,susu sejati,0.9231,0.7059,0.8,0.8889,0.6667,0.7619,0.8889,0.6667,0.7619
+7484835824719187208,Apple Asam Boi Limau & Tauhu Bergedil,18,18,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7496706511016627464,Telur Mata Masak Sos,9,9,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7512307584523750674,Spicy Crispy Beef & Nasi Butter,21,21,daging,daging lembut,0.9706,1.0,0.9851,1.0,1.0,1.0,0.9524,0.9524,0.9524
+7519755185221061896,Cottage Pie Mudah,13,13,dry parsley; garam minced meat; potato,daging kisar; parsnip kering; salt,0.7619,0.7273,0.7442,0.7692,0.7692,0.7692,0.7692,0.7692,0.7692
+7525314228987694354,Ayam Kung Pao,17,16,cili kering; kacang gajus; lada szechuan,kacang gajus goreng; lada,0.9615,0.8929,0.9259,1.0,0.9412,0.9697,0.875,0.8235,0.8485
+7543097539982069000,Dimsum Goreng Cheese,12,11,isi ayam; kulit popia,ayam kisar,0.9412,0.8421,0.8889,0.9091,0.8333,0.8696,0.9091,0.8333,0.8696
+7561291235336490258,Spicy Garlic Butter Chicken,13,13,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7594661919693278472,Kangkung Goreng Pedas Tempe,8,8,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7602499270058528007,Potato Pancake Keju,5,5,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7612149333114408199,Apple Fritters,13,12,epal hijau; icing sugar,apple hijau,0.9444,0.85,0.8947,0.9167,0.8462,0.88,0.9167,0.8462,0.88
+7612937971909610772,Nasi Baked Tuna,7,7,seaweed,rumpai laut,0.8333,0.9091,0.8696,0.8571,0.8571,0.8571,0.8571,0.8571,0.8571
+7615890003549326599,Almond Crunch Raya,6,6,butter; tepung naik sendiri,majerin cair; tepung kek,0.75,0.75,0.75,0.6667,0.6667,0.6667,0.6667,0.6667,0.6667
+7654858522575850759,Egg Tart Express,3,3,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7665925121965657362,Mi Sedaap Kolo,14,13,pewarna merah,,1.0,0.9394,0.9688,1.0,0.9286,0.963,1.0,0.9286,0.963
+7684085155908046098,Kuih Susu Bakar,5,5,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7690419676882439442,Bang Bang Chicken Popcorn,11,11,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7690817150814080262,Ayam Crispy Masam Manis,11,11,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0

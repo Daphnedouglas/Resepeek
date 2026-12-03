@@ -1,0 +1,368 @@
+{
+  "testRound": 4,
+  "runTimestamp": "2026-10-02T04:43:37.017Z",
+  "generatedAt": "2026-10-02T04:43:37.017Z",
+  "api": "http://localhost:3000",
+  "videos": 10,
+  "repeatsPerVideo": 3,
+  "coldMediaOnMiss": true,
+  "requests": {
+    "total": 70,
+    "ok": 21,
+    "hits": 18,
+    "misses": 3,
+    "failed": 49,
+    "distinctVideos": 9,
+    "urlsInList": 10
+  },
+  "cacheHitRatioPercent": 85.71,
+  "latencyMs": {
+    "miss": {
+      "label": "cache miss",
+      "count": 3,
+      "meanClient": 20597.501999996603,
+      "medianClient": 19789.494899995625,
+      "minClient": 15959.63219999522,
+      "maxClient": 26043.378899998963,
+      "p95Client": 26043.378899998963,
+      "meanServer": 20573.466666666664
+    },
+    "hit": {
+      "label": "cache hit",
+      "count": 18,
+      "meanClient": 84.16968888954983,
+      "medianClient": 87.71389999985695,
+      "minClient": 66.14479999989271,
+      "maxClient": 106.92720000445843,
+      "p95Client": 106.92720000445843,
+      "meanServer": 72.85
+    }
+  },
+  "meanStageMsPerMiss": {
+    "dbConnect": 0,
+    "aliasLookup": 24.8,
+    "dbLookup": 18.2,
+    "metadata": 6707.8,
+    "download": 6177.7,
+    "audioExtract": 1035.1,
+    "transcribe": 2158.5,
+    "structure": 2724.9,
+    "dbSave": 29.8,
+    "structureRetry": 1664.4
+  },
+  "meanStageMsPerHit": {
+    "dbConnect": 0,
+    "aliasLookup": 9.9,
+    "dbLookup": 19.9,
+    "videoRepair": 38.4
+  },
+  "apiUsage": {
+    "groqCallsMade": 7,
+    "groqCallsPerMiss": 2.33,
+    "groqCallsIfNoCache": 49,
+    "groqCallsAvoided": 42,
+    "ytDlpMetadataCalls": 3,
+    "ytDlpDownloadCalls": 3,
+    "ytDlpInvocations": 6,
+    "bytesDownloadedOnMisses": 26774627,
+    "whisperDurationSec": 247.78,
+    "chatPromptTokens": 8477,
+    "chatCompletionTokens": 5398
+  },
+  "failures": [
+    {
+      "url": "https://vt.tiktok.com/ZSbyj2JLX/",
+      "videoId": "7220662399517560091",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyj2JLX/",
+      "videoId": "7220662399517560091",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyj2JLX/",
+      "videoId": "7220662399517560091",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyj2JLX/",
+      "videoId": "7220662399517560091",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7220662399517560091?_r=1&_t=ZS-9ABvYj6riY2",
+      "videoId": "7220662399517560091",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7220662399517560091?_r=1&_t=ZS-9ABvYj6riY2",
+      "videoId": "7220662399517560091",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7220662399517560091?_r=1&_t=ZS-9ABvYj6riY2",
+      "videoId": "7220662399517560091",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjUpmr/",
+      "videoId": "7092671985238478106",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjUpmr/",
+      "videoId": "7092671985238478106",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjUpmr/",
+      "videoId": "7092671985238478106",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjUpmr/",
+      "videoId": "7092671985238478106",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7092671985238478106?_r=1&_t=ZS-9ABvZKytNjB",
+      "videoId": "7092671985238478106",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7092671985238478106?_r=1&_t=ZS-9ABvZKytNjB",
+      "videoId": "7092671985238478106",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7092671985238478106?_r=1&_t=ZS-9ABvZKytNjB",
+      "videoId": "7092671985238478106",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjUE2k/",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjUE2k/",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjUE2k/",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjUE2k/",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7083126962297769242?_r=1&_t=ZS-9ABvaalY58n",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7083126962297769242?_r=1&_t=ZS-9ABvaalY58n",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7083126962297769242?_r=1&_t=ZS-9ABvaalY58n",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyj5JDb/",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyj5JDb/",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyj5JDb/",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyj5JDb/",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7083126962297769242?_r=1&_t=ZS-9ABvc9tUdTJ",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7083126962297769242?_r=1&_t=ZS-9ABvc9tUdTJ",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7083126962297769242?_r=1&_t=ZS-9ABvc9tUdTJ",
+      "videoId": "7083126962297769242",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjyAy5/",
+      "videoId": "6982829176160046362",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjyAy5/",
+      "videoId": "6982829176160046362",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjyAy5/",
+      "videoId": "6982829176160046362",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjyAy5/",
+      "videoId": "6982829176160046362",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/6982829176160046362?_r=1&_t=ZS-9ABvdwELWU5",
+      "videoId": "6982829176160046362",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/6982829176160046362?_r=1&_t=ZS-9ABvdwELWU5",
+      "videoId": "6982829176160046362",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/6982829176160046362?_r=1&_t=ZS-9ABvdwELWU5",
+      "videoId": "6982829176160046362",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjPCXs/",
+      "videoId": "7087426417956326683",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjPCXs/",
+      "videoId": "7087426417956326683",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjPCXs/",
+      "videoId": "7087426417956326683",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjPCXs/",
+      "videoId": "7087426417956326683",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7087426417956326683?_r=1&_t=ZS-9ABvfXIcPwK",
+      "videoId": "7087426417956326683",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7087426417956326683?_r=1&_t=ZS-9ABvfXIcPwK",
+      "videoId": "7087426417956326683",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7087426417956326683?_r=1&_t=ZS-9ABvfXIcPwK",
+      "videoId": "7087426417956326683",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjFUyH/",
+      "videoId": "7092297864579239195",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjFUyH/",
+      "videoId": "7092297864579239195",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjFUyH/",
+      "videoId": "7092297864579239195",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbyjFUyH/",
+      "videoId": "7092297864579239195",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7092297864579239195?_r=1&_t=ZS-9ABvgGfMs9W",
+      "videoId": "7092297864579239195",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7092297864579239195?_r=1&_t=ZS-9ABvgGfMs9W",
+      "videoId": "7092297864579239195",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    },
+    {
+      "url": "https://www.tiktok.com/@khairulaming/video/7092297864579239195?_r=1&_t=ZS-9ABvgGfMs9W",
+      "videoId": "7092297864579239195",
+      "failureStage": "structure",
+      "error": "The AI returned a recipe without timed steps. Tap extract again — this usually works on the second try."
+    }
+  ]
+}

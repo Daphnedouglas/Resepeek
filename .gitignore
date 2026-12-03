@@ -1,0 +1,40 @@
+# secrets
+.env
+.env.*
+!.env.example
+cookies.txt
+**/cookies.txt
+
+# deps / build
+node_modules/
+.next/
+.expo/
+dist/
+web-build/
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# media / local caches
+backend-api/public/videos/*
+!backend-api/public/videos/.gitkeep
+backend-api/.recipe-cache/
+backend-api/ffmpeg.exe
+
+# native / signing
+*.pem
+*.jks
+*.p12
+*.keystore
+*.mobileprovision
+
+# python / eval noise
+__pycache__/
+*.pyc
+*.pyo
+
+# tooling / IDE
+.cursor/
+.DS_Store
+*.tsbuildinfo

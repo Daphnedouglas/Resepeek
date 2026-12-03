@@ -1,0 +1,34 @@
+{
+  "n_reviewed": 285,
+  "verdict_counts": {
+    "MY_GOLD_ERROR": 47,
+    "SPELLING": 104,
+    "EXTRACTION_ERROR": 89,
+    "TRANSLATION": 44,
+    "UNSURE": 1
+  },
+  "verdict_percent": {
+    "MY_GOLD_ERROR": 16.5,
+    "SPELLING": 36.5,
+    "EXTRACTION_ERROR": 31.2,
+    "TRANSLATION": 15.4,
+    "UNSURE": 0.4
+  },
+  "side_x_verdict": {
+    "MISSING FROM EXTRACTION | MY_GOLD_ERROR": 9,
+    "MISSING FROM EXTRACTION | SPELLING": 51,
+    "MISSING FROM MY GOLD | SPELLING": 53,
+    "MISSING FROM MY GOLD | MY_GOLD_ERROR": 38,
+    "MISSING FROM EXTRACTION | EXTRACTION_ERROR": 60,
+    "MISSING FROM MY GOLD | EXTRACTION_ERROR": 29,
+    "MISSING FROM MY GOLD | TRANSLATION": 27,
+    "MISSING FROM EXTRACTION | TRANSLATION": 17,
+    "MISSING FROM MY GOLD | UNSURE": 1
+  },
+  "real_omissions_by_ResePeek": 60,
+  "real_wrong_or_invented_by_ResePeek": 29,
+  "my_gold_errors": 47,
+  "gold_error_share_percent": 16.5,
+  "spelling_or_translation_differences": 148,
+  "unsure": 1
+}

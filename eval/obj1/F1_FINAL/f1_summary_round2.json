@@ -1,0 +1,43 @@
+{
+  "n_videos": 50,
+  "n_gold_entities": 537,
+  "n_pred_entities": 516,
+  "n_disagreements_to_review": 103,
+  "exact_matches_rescued_by_alias_or_translation": 77,
+  "token_strict": {
+    "micro_P": 0.9461,
+    "micro_R": 0.9112,
+    "micro_F1": 0.9283,
+    "macro_F1": 0.9169,
+    "micro_F1_CI95": [
+      0.907,
+      0.9476
+    ]
+  },
+  "entity_partial": {
+    "micro_P": 0.9419,
+    "micro_R": 0.905,
+    "micro_F1": 0.9231,
+    "macro_F1": 0.9123,
+    "micro_F1_CI95": [
+      0.8977,
+      0.9447
+    ]
+  },
+  "entity_exact": {
+    "micro_P": 0.9205,
+    "micro_R": 0.8845,
+    "micro_F1": 0.9022,
+    "macro_F1": 0.8931,
+    "micro_F1_CI95": [
+      0.8745,
+      0.9259
+    ]
+  },
+  "reference": {
+    "Pitsilou_2024_zero_shot_strict_F1": 0.7921,
+    "Pitsilou_2024_partial_F1star_best": 0.864,
+    "InstaFoodRoBERTa_ner": 0.8345,
+    "SciFoodNER_BioBERT": 0.9614
+  }
+}

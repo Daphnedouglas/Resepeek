@@ -1,0 +1,72 @@
+{
+  "testRound": 9,
+  "runTimestamp": "2026-10-03T06:20:38.775Z",
+  "generatedAt": "2026-10-03T06:20:38.775Z",
+  "api": "http://localhost:3000",
+  "videos": 1,
+  "repeatsPerVideo": 3,
+  "coldMediaOnMiss": true,
+  "requests": {
+    "total": 7,
+    "ok": 7,
+    "hits": 6,
+    "misses": 1,
+    "failed": 0,
+    "distinctVideos": 1,
+    "urlsInList": 1
+  },
+  "cacheHitRatioPercent": 85.71,
+  "latencyMs": {
+    "miss": {
+      "label": "cache miss",
+      "count": 1,
+      "meanClient": 21657.331599980593,
+      "medianClient": 21657.331599980593,
+      "minClient": 21657.331599980593,
+      "maxClient": 21657.331599980593,
+      "p95Client": 21657.331599980593,
+      "meanServer": 21598.4
+    },
+    "hit": {
+      "label": "cache hit",
+      "count": 6,
+      "meanClient": 97.36731666823228,
+      "medianClient": 97.2208999991417,
+      "minClient": 78.55559998750687,
+      "maxClient": 108.03610000014305,
+      "p95Client": 108.03610000014305,
+      "meanServer": 84.55
+    }
+  },
+  "meanStageMsPerMiss": {
+    "dbConnect": 0,
+    "aliasLookup": 24.9,
+    "dbLookup": 19,
+    "metadata": 3407.2,
+    "download": 12571.9,
+    "audioExtract": 547.6,
+    "transcribe": 1376.7,
+    "structure": 3591.1,
+    "dbSave": 30.9
+  },
+  "meanStageMsPerHit": {
+    "dbConnect": 0,
+    "aliasLookup": 9.9,
+    "dbLookup": 24.1,
+    "videoRepair": 44.3
+  },
+  "apiUsage": {
+    "groqCallsMade": 2,
+    "groqCallsPerMiss": 2,
+    "groqCallsIfNoCache": 14,
+    "groqCallsAvoided": 12,
+    "ytDlpMetadataCalls": 1,
+    "ytDlpDownloadCalls": 1,
+    "ytDlpInvocations": 2,
+    "bytesDownloadedOnMisses": 6905188,
+    "whisperDurationSec": 55.52,
+    "chatPromptTokens": 2688,
+    "chatCompletionTokens": 1416
+  },
+  "failures": []
+}

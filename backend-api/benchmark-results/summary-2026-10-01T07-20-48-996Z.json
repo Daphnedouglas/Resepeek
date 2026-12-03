@@ -1,0 +1,84 @@
+{
+  "testRound": 1,
+  "runTimestamp": "2026-10-01T07:13:31.546Z",
+  "generatedAt": "2026-10-01T07:13:31.546Z",
+  "api": "http://localhost:3000",
+  "videos": 10,
+  "repeatsPerVideo": 3,
+  "coldMediaOnMiss": true,
+  "requests": {
+    "total": 64,
+    "ok": 62,
+    "hits": 53,
+    "misses": 9,
+    "failed": 2,
+    "distinctVideos": 9,
+    "urlsInList": 10
+  },
+  "cacheHitRatioPercent": 85.48,
+  "latencyMs": {
+    "miss": {
+      "label": "cache miss",
+      "count": 9,
+      "meanClient": 22122.039833320512,
+      "medianClient": 22067.817800045013,
+      "minClient": 18609.399000048637,
+      "maxClient": 26086.52799999714,
+      "p95Client": 26086.52799999714,
+      "meanServer": 22088.888888888887
+    },
+    "hit": {
+      "label": "cache hit",
+      "count": 53,
+      "meanClient": 3094.8859113207404,
+      "medianClient": 116.65729999542236,
+      "minClient": 72.59589993953705,
+      "maxClient": 12328.461000084877,
+      "p95Client": 10721.827399969101,
+      "meanServer": 3080.735849056603
+    }
+  },
+  "meanStageMsPerMiss": {
+    "metadata": 6291.9,
+    "dbConnect": 0,
+    "dbLookup": 60.5,
+    "download": 7688.1,
+    "audioExtract": 937.7,
+    "transcribe": 2503.4,
+    "structure": 4547.8,
+    "dbSave": 52.1
+  },
+  "meanStageMsPerHit": {
+    "metadata": 3004.6,
+    "dbConnect": 0,
+    "dbLookup": 26.5,
+    "videoRepair": 44.2
+  },
+  "apiUsage": {
+    "groqCallsMade": 18,
+    "groqCallsPerMiss": 2,
+    "groqCallsIfNoCache": 124,
+    "groqCallsAvoided": 106,
+    "ytDlpMetadataCalls": 35,
+    "ytDlpDownloadCalls": 9,
+    "ytDlpInvocations": 44,
+    "bytesDownloadedOnMisses": 72964815,
+    "whisperDurationSec": 685.72,
+    "chatPromptTokens": 24600,
+    "chatCompletionTokens": 16035
+  },
+  "failures": [
+    {
+      "url": "https://vt.tiktok.com/ZSbU9kT98/",
+      "videoId": null,
+      "failureStage": "metadata",
+      "error": "ERROR: [vm.tiktok] ZSbU9kT98: Unable to download webpage: HTTPSConnection(host='www.tiktok.com', port=443): Failed to resolve 'www.tiktok.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError(\"HTTPSConnection(host='www.tiktok.com', port=443): Failed to resolve 'www.tiktok.com' ([Errno 11001] getaddrinfo failed)\"))"
+    },
+    {
+      "url": "https://vt.tiktok.com/ZSbU916bx/",
+      "videoId": "7483768833728154888",
+      "failureStage": "metadata",
+      "error": "yt-dlp failed: ERROR: [vm.tiktok] ZSbU916bx: Unable to download webpage: HTTPSConnection(host='www.tiktok.com', port=443): Failed to resolve 'www.tiktok.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError(\"HTTPSConnection(host='www.tiktok.com', port=443): Failed to resolve 'www.tiktok.com' ([Errno 11001] getaddrinfo failed)\"))"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+### row 7 | Khairul Aming | Agar-Agar Buah Sejuk | 7214716446797024539
+GOLD (video order)
+  G1. Ambil 1 biji tembikai merah dan potong dua
+  G2. Scoop isi tembikai keluar
+  G3. Potong buah lain seperti buah mangga, buah kiwi dan ambil buah laici dalam tin
+  G4. Susun buah-buahan ke dalam tembikai kosong
+  G5. Didihkan air dan gula-gula mengikut sukatan paket agar-agar dan masukkan 1 paket agar-agar yang jernih
+  G6. Masukkan daun pudina ke dalam campuran yang mendidih
+  G7. Keluarkan daun pudina dan tuangkan larutan agar-agar ke atas tembikai
+  G8. Rehatkan dalam suhu bilik selama 15 minit kemudian masukkan dalam peti sejuk
+  G9. Potong dan hidangkan
+EXTRACTED (stored order)
+  E1. Ambil sebiji tebikan merah
+  E2. Potong tebikan merah dua
+  E3. Scoop isi tebikan dengan scoop aiskrim atau sudu
+  E4. Potong buah mangga, buah kiwi, buah laici dalam tin
+  E5. Susun buah-buah dalam kulit tembikai
+  E6. Didihkan air
+  E7. Masukkan satu paket agar-agar jernih ke dalam air mendidih
+  E8. Masukkan daun pudina ke dalam agar-agar mendidih, kemudian keluarkan
+  E9. Tuangkan agar-agar ke dalam bekas tebikan
+  E10. Kacau agar-agar supaya tiada buih
+  E11. Biarkan agar-agar rehat selama 15 minit
+  E12. Masukkan agar-agar ke dalam peti sejuk
+  E13. Potong agar-agar siap
+
+### row 28 | Khairul Aming | Sup Ayam & Sup Ikan Siam | 7478170848759696648
+GOLD (video order)
+  G1. Masukkan 2 biji bawang merah, 5 ulas bawang putih dan tumis
+  G2. Masukkan 5 akar ketumbar, 5 cili kering dan tambahkan 1 ekor ayam, garam secukup rasa dan air
+  G3. Masukkan 1 paket sup siam dan perencah sup dan masak sehingga ayam lembut
+  G4. Masukkan 1 biji tomato dan cili padi
+  G5. Padamkan api dan tambahkan 3 sudu sos ikan dan perahkan 1 biji limau nipis
+  G6. Taburkan daun ketumbar di atas
+  G7. Masukkan 2 biji bawang merah, 5 ulas bawang putih, tumiskan dan masukkan rempah sup ikan
+  G8. Masukkan 5 akar ketumbar, 5 cili kering, 1 paket sup siam dan masukkan ikan
+  G9. Masukkan seasoning lain seperti tomato dan cili
+  G10. Padamkan api, masukkan 3 sudu sos ikan, perah 2-3 limau nipis dan daun ketumbar
+EXTRACTED (stored order)
+  E1. Ambil bawang merah, bawang putih, akar ketumbar, cili kering dan ayam
+  E2. Tumis bawang merah dan bawang putih sekejap, kemudian masukkan akar ketumbar dan cili kering
+  E3. Masukkan ayam
+  E4. Masukkan garam dan air
+  E5. Masukkan 3 sudu sup siam
+  E6. Masak hingga ayam lembut, kemudian masukkan tomato
+  E7. Masukkan cili padi
+  E8. Padamkan api, tambahkan 3 sudu sos ikan dan perah limau nipis
+  E9. Masukkan daun ketumbar, hidang dengan nasi putih dan telur dadar
+  E10. Tumis bawang merah dan bawang putih untuk sup ikan
+  E11. Masukkan 3 sudu sup ikan (paket)
+  E12. Masukkan akar ketumbar dan cili kering
+  E13. Masukkan spaghetti dan ikan
+  E14. Masukkan cili padi, tomato, padamkan api, tambahkan 3 sudu sos ikan dan perah 2-5 limau nipis
+  E15. Masukkan daun ketumbar
+
+### row 20 | Che Sayang | Nasi Goreng Udang | 7357252739862203655
+GOLD (video order)
+  G1. Panaskan minyak dan masukkan udang yang telah dibuang kulit dan goreng sehingga merah dan keluarkan
+  G2. Masukkan 4 biji telur, scramblekan dan ketepikan
+  G3. Tumis bawang putih dalam minyak, masukkan mix veggies dan goreng sampai naik bau
+  G4. Masukkan nasi, 1-2 sudu perencah nasi goreng dan gaul
+  G5. Masukkan telur dan udang ke dalam nasi goreng
+  G6. Masukkan minyak bijan, hirisan bawang ke atas nasi dan gaul
+EXTRACTED (stored order)
+  E1. Panaskan minyak, masukkan udang yang telah dibuang kulit dan goreng hingga merah sikit
+  E2. Masukkan telur 4 biji, goreng dan scramble hingga masak
+  E3. Tambah sedikit minyak, tumis bawang putih yang telah diracik; boleh tambah mixed veggie secara optional
+  E4. Goreng sehingga naik bau sebelum menambah nasi
+  E5. Masukkan nasi semalaman yang berderai dan goreng bersama bahan lain
+  E6. Masukkan 1-2 sudu perencah nasi goreng instant dan gaul rata
+  E7. Gaul, kemudian masukkan telur goreng yang telah disediakan tadi
+  E8. Masukkan udang yang telah digoreng tadi
+  E9. Gaul sekejap, kemudian tambah sedikit minyak bijan untuk aroma
+  E10. Taburkan hirisan daun bawang, gaul lagi dan siapkan nasi goreng udang
+
+### row 42 | Che Sayang | Potato Pancake Keju | 7602499270058528007
+GOLD (video order)
+  G1. Potong nipis dan panjang 2 biji kentang
+  G2. Keringkan hirisan kentang menggunakan tisu
+  G3. Pindahkan hirisan kentang yang telah dikeringkan ke dalam mangkuk,masukkan 2 sudu tepung jagung, sedikit garam dan sedikit minyak masak
+  G4. Gaulkan bahan dan panaskan kuali
+  G5. Masukkan minyak ke dalam kuali dan kentang dan ratakan
+  G6. Terbalikkan kentang apabila sudah naik bau
+  G7. Ratakan cheese mozarella di bahagian tepi kentang
+  G8. Flip kan kentang dari bahagian bawah dan kepitkan bersama
+  G9. Hidangkan
+EXTRACTED (stored order)
+  E1. Potong kentang nipis dan panjang
+  E2. Keringkan kentang di atas tisu dan tekan sedikit
+  E3. Campurkan kentang dengan tepung jagung, garam, dan minyak masak, gaul hingga sekata
+  E4. Panaskan kuali dan letakkan minyak
+  E5. Letakkan kentang di kuali, ratakan dan tekan sedikit
+  E6. Flip pancake, letakkan mozzarella di tepi dan ratakan
+  E7. Flip lagi hingga kedua‑dua sisi garing, tekan sedikit
+  E8. Hidangkan pancake dengan mozzarella cair
+
